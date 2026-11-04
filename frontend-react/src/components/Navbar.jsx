@@ -1,12 +1,12 @@
 import { useState } from "react";
 
-const LINKS = ["Home", "Actividades", "Eventos", "Publicar", "Sobre"];
+const LINKS = ["Main", "Actividades", "Eventos", "Informações", "Mundo"];
 
 export default function Navbar() {
   // Substitui o classList.toggle("mobile-menu")
   const [menuOpen, setMenuOpen] = useState(false);
   // Substitui o classList.add/remove("active")
-  const [activeLink, setActiveLink] = useState("Home");
+  const [activeLink, setActiveLink] = useState("Main");
 
   return (
     <nav className="navbar">
